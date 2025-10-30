@@ -1,5 +1,5 @@
 {
-  "name": "@modelcontextprotocol/server-trello",
+  "name": "@iflow-mcp/mcp-server-trello",
   "version": "0.1.0",
   "description": "A Model Context Protocol (MCP) server for interacting with Trello boards",
   "type": "module",
